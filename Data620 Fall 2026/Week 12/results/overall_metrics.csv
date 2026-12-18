@@ -1,0 +1,14 @@
+,value
+nodes,14993.0
+edges,140944.0
+total_emails,1367285.0
+density,0.0006270446663797072
+reciprocity,0.291321375865592
+avg_clustering,0.24019884506361228
+transitivity,0.1283874450493339
+giant_component_frac,0.9965317148002402
+n_communities,42.0
+modularity,0.6584578581688841
+out_degree_centralization,0.04333262247157929
+in_degree_centralization,0.040397528094670766
+degree_centralization,0.052697618215183824

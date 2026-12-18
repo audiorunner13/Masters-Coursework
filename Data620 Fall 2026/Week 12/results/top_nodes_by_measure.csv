@@ -1,0 +1,16 @@
+in_strength,out_strength,betweenness,closeness,pagerank,eigenvector
+richard.shapiro@enron.com,pete.davis@enron.com,jeff.dasovich@enron.com,john.lavorato@enron.com,tana.jones@enron.com,tana.jones@enron.com
+steven.kean@enron.com,jeff.dasovich@enron.com,steven.kean@enron.com,louise.kitchen@enron.com,louise.kitchen@enron.com,louise.kitchen@enron.com
+jeff.dasovich@enron.com,tana.jones@enron.com,louise.kitchen@enron.com,david.delainey@enron.com,vince.kaminski@enron.com,vince.kaminski@enron.com
+tana.jones@enron.com,kay.mann@enron.com,tana.jones@enron.com,tim.belden@enron.com,sally.beck@enron.com,sally.beck@enron.com
+james.steffes@enron.com,chris.germany@enron.com,sally.beck@enron.com,janet.dietrich@enron.com,sara.shackleton@enron.com,sara.shackleton@enron.com
+mark.guzman@enron.com,vince.kaminski@enron.com,david.delainey@enron.com,christopher.calger@enron.com,john.lavorato@enron.com,john.lavorato@enron.com
+sara.shackleton@enron.com,sara.shackleton@enron.com,john.lavorato@enron.com,mark.taylor@enron.com,steven.kean@enron.com,steven.kean@enron.com
+mark.taylor@enron.com,victor.lamadrid@enron.com,james.steffes@enron.com,greg.whalley@enron.com,mark.taylor@enron.com,mark.taylor@enron.com
+geir.solberg@enron.com,steven.kean@enron.com,susan.scott@enron.com,barry.tycholiz@enron.com,jeff.skilling@enron.com,jeff.skilling@enron.com
+ryan.slinger@enron.com,enron.announcements@enron.com,jeffery.fawcett@enron.com,david.forster@enron.com,kenneth.lay@enron.com,kenneth.lay@enron.com
+craig.dean@enron.com,susan.mara@enron.com,vince.kaminski@enron.com,kay.chapman@enron.com,gerald.nemec@enron.com,gerald.nemec@enron.com
+susan.mara@enron.com,mary.cook@enron.com,kristin.walsh@enron.com,david.oxley@enron.com,jeff.dasovich@enron.com,jeff.dasovich@enron.com
+louise.kitchen@enron.com,eric.bass@enron.com,mark.taylor@enron.com,richard.shapiro@enron.com,richard.shapiro@enron.com,richard.shapiro@enron.com
+sally.beck@enron.com,kenneth.thibodeaux@enron.com,john.arnold@enron.com,james.steffes@enron.com,greg.whalley@enron.com,greg.whalley@enron.com
+paul.kaufman@enron.com,james.steffes@enron.com,sara.shackleton@enron.com,steven.kean@enron.com,daren.farmer@enron.com,daren.farmer@enron.com
